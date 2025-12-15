@@ -1,0 +1,5 @@
+{
+  "name": "MSU Neso Tracker",
+  "description": "Rastreador de NESOs mintados por carteira utilizando a API do MSU. Visualize dados diários e semanais.",
+  "requestFramePermissions": []
+}
